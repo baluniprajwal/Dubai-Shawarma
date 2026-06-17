@@ -1,0 +1,8 @@
+{
+  "name": "Dubai Shawarma",
+  "description": "A classic Middle Eastern restaurant featuring authentic wood-fired shawarma.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
